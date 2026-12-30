@@ -159,7 +159,7 @@ header > p {
     padding-left: 10px; /*os Paddings fazem com que o texto comece a se "espremer mais rápido quando a página é diminuida de tamanho"*/
     margin: auto; /*O margin auto é necesário pra centralizar pois quando foi colocado o max-width ele virou um bloco, assim o margin auto pode ser usado para centralizar ele*/
     text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.356);
-    margin-bottom: 20px;
+    padding-bottom: 50px;
 }
 
 div.video {
